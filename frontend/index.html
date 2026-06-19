@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MongoDB & Backend Tutorial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Text Storage App</h1>
+            <p>Learn how to connect frontend, backend, and MongoDB!</p>
+        </header>
+
+        <section class="input-section">
+            <h2>Add New Data</h2>
+            <form id="textForm">
+                <input type="text" id="textInput" placeholder="Enter some text to store..." required>
+                <button type="submit">Save to Database</button>
+            </form>
+            <p id="statusMessage"></p>
+        </section>
+
+        <section class="data-section">
+            <h2>Stored Data</h2>
+            <button id="refreshButton">Refresh Data</button>
+            <div id="dataList" class="data-list">
+                <!-- Data will be loaded here -->
+                <p class="loading">Loading data from backend...</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
