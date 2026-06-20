@@ -1,0 +1,12 @@
+{
+  "name": "frontend",
+  "version": "1.0.0",
+  "description": "Frontend for sample application",
+  "scripts": {
+    "start": "serve -l 5000 .",
+    "dev": "serve -l 5000 ."
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
